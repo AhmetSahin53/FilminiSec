@@ -41,3 +41,10 @@ Projeyi kendi bilgisayarınızda yerel (local) olarak ayağa kaldırmak için a�
 3. Projeyi IDE'niz üzerinden veya terminalden Maven ile çalıştırın:
 ```bash
    mvn spring-boot:run
+2. Frontend Kurulumu (React)
+Yeni bir terminal açıp filminisec dizinine gidin.
+
+Bağımlılıkları indirin:npm install --legacy-peer-deps
+Geliştirme sunucusunu başlatın:npm run dev
+
+Geliştirici: Ahmet Muhammed Şahin
