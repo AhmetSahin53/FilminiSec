@@ -1,0 +1,34 @@
+# =========================
+# FRONTEND (React / Vite)
+# =========================
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+
+# =========================
+# BACKEND (Spring Boot)
+# =========================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+*.log
+app.log
+app-error.log
+
+# =========================
+# IDE & İşletim Sistemi
+# =========================
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# =========================
+# Çevre Değişkenleri (Güvenlik)
+# =========================
+.env
+.env.*
